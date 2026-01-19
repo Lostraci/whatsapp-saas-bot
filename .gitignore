@@ -1,0 +1,23 @@
+# --- GENEL DOSYALAR (İşletim Sistemi ve IDE) ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# --- NODE.JS (Gateway Klasörü İçin) ---
+node_modules/
+package-lock.json
+.wwebjs_auth/
+.wwebjs_cache/
+.env
+
+# --- JAVA (Backend Klasörü İçin) ---
+target/
+*.class
+*.jar
+*.war
+.mvn/
+mvnw
+mvnw.cmd
+HELP.md
